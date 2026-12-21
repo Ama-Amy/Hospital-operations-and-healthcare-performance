@@ -1,5 +1,5 @@
-# Raw Data
+# Raw data
 
-   Place your original, unmodified source data here.
+Intentionally empty. The five raw CSV files, the zipped copy and the database build script are kept in a private folder outside this repository (see `.gitignore`).
 
-   **Never edit files in this folder.** This is your source of truth.
+The data source and licence are recorded in the main README and in `project_metadata.yml`.
