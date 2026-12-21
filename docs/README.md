@@ -5,7 +5,7 @@ Supporting documentation for the project.
 Contents:
 
 - `p3_memo.pdf`: the one-page memo (seven answers, three recommendations, one data limitation)
-- the client brief (the version written for the management team)
+- `p3_Hospital_Operations_Healthcare_Performance`: the client brief (the version written for the management team)
 - a short data-handling note: what stays private and what is published
 - a decision log of choices made during the analysis
 
