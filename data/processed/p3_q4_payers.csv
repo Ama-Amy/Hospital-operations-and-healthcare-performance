@@ -1,0 +1,11 @@
+payer_name,encounters,pct_of_encounters,total_cost,avg_claim_cost,coverage_pct,zero_coverage_encounters
+Medicare,11371,40.8,24647229,2167.55,78.0,61
+NO_INSURANCE,8807,31.6,49259290,5593.20,0.0,8807
+Medicaid,1443,5.2,8954131,6205.22,94.0,5
+Humana,1084,3.9,3543921,3269.30,0.1,1038
+Aetna,936,3.4,2589956,2767.05,0.1,898
+"Blue Cross Blue Shield",925,3.3,3002166,3245.58,69.1,336
+"Dual Eligible",912,3.3,1546926,1696.19,89.3,127
+UnitedHealthcare,900,3.2,2563508,2848.34,0.2,820
+"Cigna Health",809,2.9,2424533,2996.95,0.0,790
+Anthem,704,2.5,2982715,4236.81,0.0,704

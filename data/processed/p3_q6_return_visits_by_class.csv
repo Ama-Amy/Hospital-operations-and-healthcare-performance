@@ -1,0 +1,7 @@
+encounter_class,encounters,returns_30d,return_rate_pct,overlapping
+urgentcare,3666,2758,75.2,0
+emergency,2322,1534,66.1,9
+inpatient,1135,747,65.8,83
+ambulatory,12537,8032,64.1,128
+outpatient,6300,3662,58.1,2
+wellness,1931,434,22.5,0

@@ -1,0 +1,7 @@
+encounter_class,encounters,total_cost,pct_of_total_cost,avg_claim_cost,zero_cost_encounters
+ambulatory,12537,36283441,35.7,2894.11,4
+urgentcare,3666,23349350,23.0,6369.16,0
+outpatient,6300,14094967,13.9,2237.30,0
+emergency,2322,10750052,10.6,4629.65,6
+inpatient,1135,8809134,8.7,7761.35,28
+wellness,1931,8227432,8.1,4260.71,51

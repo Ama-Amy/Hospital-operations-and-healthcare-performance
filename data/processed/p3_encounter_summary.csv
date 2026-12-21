@@ -1,0 +1,650 @@
+encounter_year,encounter_class,payer_name,encounters,total_cost
+2011,ambulatory,Aetna,6,64267.07
+2011,ambulatory,Anthem,12,37259.32
+2011,ambulatory,"Blue Cross Blue Shield",8,134198.64
+2011,ambulatory,"Cigna Health",10,71517.26
+2011,ambulatory,"Dual Eligible",11,22408.31
+2011,ambulatory,Humana,52,25743.01
+2011,ambulatory,Medicaid,24,229931.18
+2011,ambulatory,Medicare,213,445111.30
+2011,ambulatory,NO_INSURANCE,262,362772.32
+2011,ambulatory,UnitedHealthcare,69,99121.03
+2011,emergency,"Dual Eligible",1,22985.29
+2011,emergency,Humana,3,19326.33
+2011,emergency,Medicaid,3,6472.23
+2011,emergency,Medicare,30,114570.72
+2011,emergency,NO_INSURANCE,15,50591.76
+2011,emergency,UnitedHealthcare,3,32514.26
+2011,inpatient,"Blue Cross Blue Shield",1,174.26
+2011,inpatient,"Dual Eligible",1,0.00
+2011,inpatient,Medicaid,3,32119.25
+2011,inpatient,Medicare,51,652494.44
+2011,inpatient,NO_INSURANCE,27,369104.63
+2011,outpatient,Aetna,11,2920.60
+2011,outpatient,Anthem,15,5860.38
+2011,outpatient,"Blue Cross Blue Shield",14,17143.18
+2011,outpatient,"Cigna Health",8,23701.70
+2011,outpatient,"Dual Eligible",12,12024.53
+2011,outpatient,Humana,4,741.71
+2011,outpatient,Medicaid,20,15009.86
+2011,outpatient,Medicare,151,270570.55
+2011,outpatient,NO_INSURANCE,82,224360.28
+2011,outpatient,UnitedHealthcare,10,3209.64
+2011,urgentcare,Humana,1,278.58
+2011,urgentcare,Medicaid,2,421.16
+2011,urgentcare,Medicare,20,91207.86
+2011,urgentcare,NO_INSURANCE,7,175716.18
+2011,wellness,Aetna,5,33863.63
+2011,wellness,Anthem,5,4906.42
+2011,wellness,"Blue Cross Blue Shield",7,6801.48
+2011,wellness,"Cigna Health",9,10485.55
+2011,wellness,"Dual Eligible",5,6208.36
+2011,wellness,Humana,4,5006.30
+2011,wellness,Medicaid,4,4128.34
+2011,wellness,Medicare,96,520953.64
+2011,wellness,NO_INSURANCE,31,167692.27
+2011,wellness,UnitedHealthcare,8,10041.92
+2012,ambulatory,Aetna,18,54670.44
+2012,ambulatory,Anthem,20,168450.47
+2012,ambulatory,"Blue Cross Blue Shield",57,525194.02
+2012,ambulatory,"Cigna Health",28,219267.63
+2012,ambulatory,"Dual Eligible",16,10923.04
+2012,ambulatory,Humana,45,96449.03
+2012,ambulatory,Medicaid,54,502748.21
+2012,ambulatory,Medicare,222,313991.60
+2012,ambulatory,NO_INSURANCE,412,1587691.91
+2012,ambulatory,UnitedHealthcare,23,126960.88
+2012,emergency,Aetna,3,454.56
+2012,emergency,Anthem,1,9110.75
+2012,emergency,"Blue Cross Blue Shield",3,8609.57
+2012,emergency,"Cigna Health",5,8675.30
+2012,emergency,"Dual Eligible",6,12642.64
+2012,emergency,Humana,7,11628.55
+2012,emergency,Medicaid,9,42941.30
+2012,emergency,Medicare,92,242375.25
+2012,emergency,NO_INSURANCE,57,597440.85
+2012,inpatient,Aetna,4,14143.46
+2012,inpatient,Anthem,1,7318.22
+2012,inpatient,"Blue Cross Blue Shield",1,146.18
+2012,inpatient,Humana,2,17892.83
+2012,inpatient,Medicaid,1,289.71
+2012,inpatient,Medicare,60,583418.20
+2012,inpatient,NO_INSURANCE,24,216886.10
+2012,outpatient,Aetna,16,37506.79
+2012,outpatient,Anthem,19,38799.30
+2012,outpatient,"Blue Cross Blue Shield",24,15765.79
+2012,outpatient,"Cigna Health",12,29282.11
+2012,outpatient,"Dual Eligible",5,39408.85
+2012,outpatient,Humana,20,12160.20
+2012,outpatient,Medicaid,30,65328.36
+2012,outpatient,Medicare,166,341806.52
+2012,outpatient,NO_INSURANCE,130,405465.31
+2012,outpatient,UnitedHealthcare,22,40684.54
+2012,urgentcare,Anthem,1,142.58
+2012,urgentcare,"Blue Cross Blue Shield",8,1412.64
+2012,urgentcare,"Cigna Health",2,285.16
+2012,urgentcare,"Dual Eligible",22,3408.76
+2012,urgentcare,Humana,4,570.32
+2012,urgentcare,Medicaid,3,699.74
+2012,urgentcare,Medicare,149,274932.14
+2012,urgentcare,NO_INSURANCE,108,1612096.26
+2012,urgentcare,UnitedHealthcare,2,285.16
+2012,wellness,Aetna,4,4186.35
+2012,wellness,Anthem,13,12794.42
+2012,wellness,"Blue Cross Blue Shield",8,8863.00
+2012,wellness,"Cigna Health",6,6797.42
+2012,wellness,"Dual Eligible",6,50010.98
+2012,wellness,Humana,12,13717.46
+2012,wellness,Medicaid,8,6352.58
+2012,wellness,Medicare,105,518589.38
+2012,wellness,NO_INSURANCE,22,128326.05
+2012,wellness,UnitedHealthcare,8,8315.23
+2013,ambulatory,Aetna,23,136888.88
+2013,ambulatory,Anthem,24,154674.20
+2013,ambulatory,"Blue Cross Blue Shield",40,230964.79
+2013,ambulatory,"Cigna Health",35,220493.93
+2013,ambulatory,"Dual Eligible",13,37338.53
+2013,ambulatory,Humana,41,82402.58
+2013,ambulatory,Medicaid,99,977864.42
+2013,ambulatory,Medicare,335,336854.10
+2013,ambulatory,NO_INSURANCE,473,1242768.72
+2013,ambulatory,UnitedHealthcare,23,139891.01
+2013,emergency,Aetna,3,11675.16
+2013,emergency,Anthem,5,28377.28
+2013,emergency,"Blue Cross Blue Shield",4,6797.82
+2013,emergency,"Cigna Health",6,2451.41
+2013,emergency,Humana,7,11335.06
+2013,emergency,Medicaid,13,97674.88
+2013,emergency,Medicare,134,344217.70
+2013,emergency,NO_INSURANCE,51,321558.15
+2013,emergency,UnitedHealthcare,2,11763.75
+2013,inpatient,Anthem,1,146.18
+2013,inpatient,"Blue Cross Blue Shield",3,2325.42
+2013,inpatient,"Cigna Health",1,146.18
+2013,inpatient,Humana,5,9575.79
+2013,inpatient,Medicaid,6,61706.31
+2013,inpatient,Medicare,56,470247.10
+2013,inpatient,NO_INSURANCE,61,273267.50
+2013,inpatient,UnitedHealthcare,1,22116.66
+2013,outpatient,Aetna,16,55840.88
+2013,outpatient,Anthem,20,84219.16
+2013,outpatient,"Blue Cross Blue Shield",26,50922.08
+2013,outpatient,"Cigna Health",19,25855.38
+2013,outpatient,"Dual Eligible",6,1430.77
+2013,outpatient,Humana,20,63416.05
+2013,outpatient,Medicaid,40,103075.20
+2013,outpatient,Medicare,158,339551.67
+2013,outpatient,NO_INSURANCE,161,556328.72
+2013,outpatient,UnitedHealthcare,19,69480.69
+2013,urgentcare,Aetna,2,557.16
+2013,urgentcare,Anthem,1,142.58
+2013,urgentcare,"Blue Cross Blue Shield",7,1134.06
+2013,urgentcare,"Dual Eligible",28,5127.04
+2013,urgentcare,Humana,4,570.32
+2013,urgentcare,Medicaid,1,278.58
+2013,urgentcare,Medicare,172,605971.15
+2013,urgentcare,NO_INSURANCE,142,2213028.74
+2013,urgentcare,UnitedHealthcare,2,285.16
+2013,wellness,Aetna,8,14855.69
+2013,wellness,Anthem,3,4677.20
+2013,wellness,"Blue Cross Blue Shield",13,14608.07
+2013,wellness,"Cigna Health",9,9183.83
+2013,wellness,"Dual Eligible",3,13201.56
+2013,wellness,Humana,9,9657.14
+2013,wellness,Medicaid,5,5686.22
+2013,wellness,Medicare,100,436968.94
+2013,wellness,NO_INSURANCE,34,181436.92
+2013,wellness,UnitedHealthcare,2,2258.40
+2014,ambulatory,Aetna,149,465090.44
+2014,ambulatory,Anthem,74,168611.24
+2014,ambulatory,"Blue Cross Blue Shield",68,174731.98
+2014,ambulatory,"Cigna Health",65,51257.33
+2014,ambulatory,"Dual Eligible",44,53872.77
+2014,ambulatory,Humana,138,596776.33
+2014,ambulatory,Medicaid,151,1207840.72
+2014,ambulatory,Medicare,809,978987.98
+2014,ambulatory,NO_INSURANCE,703,1752035.28
+2014,ambulatory,UnitedHealthcare,140,558380.33
+2014,emergency,Aetna,2,11408.43
+2014,emergency,Anthem,3,39617.23
+2014,emergency,"Blue Cross Blue Shield",3,1308.48
+2014,emergency,"Cigna Health",2,292.36
+2014,emergency,"Dual Eligible",4,45730.54
+2014,emergency,Humana,3,9224.78
+2014,emergency,Medicaid,13,68490.48
+2014,emergency,Medicare,119,205179.75
+2014,emergency,NO_INSURANCE,62,569406.81
+2014,emergency,UnitedHealthcare,5,22886.84
+2014,inpatient,Aetna,11,116022.07
+2014,inpatient,Anthem,2,2263.11
+2014,inpatient,Humana,19,146952.63
+2014,inpatient,Medicaid,3,21170.41
+2014,inpatient,Medicare,45,316999.06
+2014,inpatient,NO_INSURANCE,35,361700.41
+2014,inpatient,UnitedHealthcare,3,30409.43
+2014,outpatient,Aetna,49,79830.42
+2014,outpatient,Anthem,25,18208.73
+2014,outpatient,"Blue Cross Blue Shield",16,14806.20
+2014,outpatient,"Cigna Health",26,27908.10
+2014,outpatient,"Dual Eligible",9,1991.43
+2014,outpatient,Humana,48,87524.94
+2014,outpatient,Medicaid,43,92666.38
+2014,outpatient,Medicare,264,314834.89
+2014,outpatient,NO_INSURANCE,178,622315.60
+2014,outpatient,UnitedHealthcare,36,114683.65
+2014,urgentcare,Aetna,4,706.32
+2014,urgentcare,Anthem,1,142.58
+2014,urgentcare,"Blue Cross Blue Shield",13,1989.54
+2014,urgentcare,"Dual Eligible",21,3402.18
+2014,urgentcare,Humana,2,421.16
+2014,urgentcare,Medicaid,5,984.90
+2014,urgentcare,Medicare,167,357439.79
+2014,urgentcare,NO_INSURANCE,112,1657475.43
+2014,urgentcare,UnitedHealthcare,2,421.16
+2014,wellness,Aetna,12,15614.85
+2014,wellness,Anthem,7,8463.92
+2014,wellness,"Blue Cross Blue Shield",6,7265.10
+2014,wellness,"Cigna Health",8,7433.05
+2014,wellness,"Dual Eligible",4,31889.87
+2014,wellness,Humana,9,9294.42
+2014,wellness,Medicaid,6,7093.01
+2014,wellness,Medicare,93,378894.00
+2014,wellness,NO_INSURANCE,35,161895.24
+2014,wellness,UnitedHealthcare,9,9418.09
+2015,ambulatory,Aetna,29,80654.31
+2015,ambulatory,Anthem,30,142494.98
+2015,ambulatory,"Blue Cross Blue Shield",42,207159.37
+2015,ambulatory,"Cigna Health",11,46780.38
+2015,ambulatory,"Dual Eligible",21,28146.19
+2015,ambulatory,Humana,39,129580.90
+2015,ambulatory,Medicaid,95,1031185.11
+2015,ambulatory,Medicare,344,309393.16
+2015,ambulatory,NO_INSURANCE,436,1747547.09
+2015,ambulatory,UnitedHealthcare,26,161754.05
+2015,emergency,Aetna,3,24799.20
+2015,emergency,Anthem,1,1065.87
+2015,emergency,"Blue Cross Blue Shield",1,12531.34
+2015,emergency,"Cigna Health",5,22978.45
+2015,emergency,"Dual Eligible",3,9271.25
+2015,emergency,Humana,3,441.08
+2015,emergency,Medicaid,13,39654.92
+2015,emergency,Medicare,148,404864.31
+2015,emergency,NO_INSURANCE,48,378080.42
+2015,emergency,UnitedHealthcare,3,1515.10
+2015,inpatient,Aetna,1,146.18
+2015,inpatient,Anthem,3,6001.69
+2015,inpatient,"Blue Cross Blue Shield",3,2053.42
+2015,inpatient,"Cigna Health",3,50336.24
+2015,inpatient,"Dual Eligible",1,22112.39
+2015,inpatient,Humana,19,204728.26
+2015,inpatient,Medicaid,2,433.57
+2015,inpatient,Medicare,50,382192.19
+2015,inpatient,NO_INSURANCE,28,391819.15
+2015,inpatient,UnitedHealthcare,1,146.18
+2015,outpatient,Aetna,32,41010.06
+2015,outpatient,Anthem,14,16572.91
+2015,outpatient,"Blue Cross Blue Shield",30,48061.88
+2015,outpatient,"Cigna Health",18,24187.72
+2015,outpatient,"Dual Eligible",4,5595.22
+2015,outpatient,Humana,38,98368.26
+2015,outpatient,Medicaid,46,62526.46
+2015,outpatient,Medicare,190,322782.78
+2015,outpatient,NO_INSURANCE,118,584425.23
+2015,outpatient,UnitedHealthcare,16,42333.18
+2015,urgentcare,Aetna,6,1399.48
+2015,urgentcare,Anthem,3,835.74
+2015,urgentcare,"Blue Cross Blue Shield",4,842.32
+2015,urgentcare,"Cigna Health",2,421.16
+2015,urgentcare,"Dual Eligible",10,13795.74
+2015,urgentcare,Humana,4,1250.32
+2015,urgentcare,Medicaid,4,22079.26
+2015,urgentcare,Medicare,171,211474.33
+2015,urgentcare,NO_INSURANCE,175,2081227.47
+2015,urgentcare,UnitedHealthcare,1,278.58
+2015,wellness,Aetna,6,6716.95
+2015,wellness,Anthem,6,29896.51
+2015,wellness,"Blue Cross Blue Shield",6,5623.67
+2015,wellness,"Cigna Health",10,11159.02
+2015,wellness,"Dual Eligible",6,17811.62
+2015,wellness,Humana,10,10442.34
+2015,wellness,Medicaid,4,4711.43
+2015,wellness,Medicare,90,425975.13
+2015,wellness,NO_INSURANCE,29,188854.90
+2015,wellness,UnitedHealthcare,4,4126.47
+2016,ambulatory,Aetna,34,81839.27
+2016,ambulatory,Anthem,26,92671.94
+2016,ambulatory,"Blue Cross Blue Shield",38,189155.90
+2016,ambulatory,"Cigna Health",34,228420.31
+2016,ambulatory,"Dual Eligible",19,6413.47
+2016,ambulatory,Humana,33,147532.71
+2016,ambulatory,Medicaid,55,391753.55
+2016,ambulatory,Medicare,425,439301.63
+2016,ambulatory,NO_INSURANCE,383,963619.45
+2016,ambulatory,UnitedHealthcare,26,128258.91
+2016,emergency,Aetna,6,39681.33
+2016,emergency,Anthem,1,148.94
+2016,emergency,"Blue Cross Blue Shield",4,584.72
+2016,emergency,"Cigna Health",3,4645.18
+2016,emergency,"Dual Eligible",4,30039.66
+2016,emergency,Humana,4,12591.65
+2016,emergency,Medicaid,5,9099.08
+2016,emergency,Medicare,143,328488.59
+2016,emergency,NO_INSURANCE,77,586994.61
+2016,emergency,UnitedHealthcare,3,450.17
+2016,inpatient,Anthem,1,277.10
+2016,inpatient,"Blue Cross Blue Shield",5,72249.07
+2016,inpatient,"Cigna Health",2,3594.06
+2016,inpatient,"Dual Eligible",37,87376.13
+2016,inpatient,Humana,9,104345.69
+2016,inpatient,Medicaid,3,6607.97
+2016,inpatient,Medicare,37,195084.71
+2016,inpatient,NO_INSURANCE,30,365507.40
+2016,outpatient,Aetna,24,28111.42
+2016,outpatient,Anthem,19,26663.32
+2016,outpatient,"Blue Cross Blue Shield",23,31656.07
+2016,outpatient,"Cigna Health",30,57578.12
+2016,outpatient,"Dual Eligible",2,560.96
+2016,outpatient,Humana,26,29314.51
+2016,outpatient,Medicaid,33,65479.39
+2016,outpatient,Medicare,150,136924.97
+2016,outpatient,NO_INSURANCE,148,666471.39
+2016,outpatient,UnitedHealthcare,26,52459.04
+2016,urgentcare,Aetna,14,2132.12
+2016,urgentcare,Anthem,1,278.58
+2016,urgentcare,"Blue Cross Blue Shield",2,421.16
+2016,urgentcare,"Cigna Health",4,842.32
+2016,urgentcare,"Dual Eligible",5,1711.70
+2016,urgentcare,Humana,1,278.58
+2016,urgentcare,Medicaid,1,142.58
+2016,urgentcare,Medicare,146,137668.05
+2016,urgentcare,NO_INSURANCE,163,1810446.29
+2016,urgentcare,UnitedHealthcare,4,842.32
+2016,wellness,Aetna,4,4154.06
+2016,wellness,Anthem,8,9034.47
+2016,wellness,"Blue Cross Blue Shield",10,11749.02
+2016,wellness,"Cigna Health",9,10428.99
+2016,wellness,"Dual Eligible",8,37943.60
+2016,wellness,Humana,13,29579.05
+2016,wellness,Medicaid,7,6013.80
+2016,wellness,Medicare,87,492315.75
+2016,wellness,NO_INSURANCE,31,213463.39
+2016,wellness,UnitedHealthcare,5,5302.90
+2017,ambulatory,Aetna,24,66189.56
+2017,ambulatory,Anthem,24,254838.09
+2017,ambulatory,"Blue Cross Blue Shield",31,238516.29
+2017,ambulatory,"Cigna Health",36,134826.48
+2017,ambulatory,"Dual Eligible",27,30843.72
+2017,ambulatory,Humana,36,312920.88
+2017,ambulatory,Medicaid,88,1140289.67
+2017,ambulatory,Medicare,429,436231.78
+2017,ambulatory,NO_INSURANCE,267,931301.44
+2017,ambulatory,UnitedHealthcare,25,57488.63
+2017,emergency,Aetna,4,16403.83
+2017,emergency,Anthem,6,9371.64
+2017,emergency,"Blue Cross Blue Shield",3,9827.10
+2017,emergency,"Cigna Health",4,7672.91
+2017,emergency,"Dual Eligible",3,29332.73
+2017,emergency,Humana,6,28827.15
+2017,emergency,Medicaid,16,81291.12
+2017,emergency,Medicare,132,281216.31
+2017,emergency,NO_INSURANCE,41,383137.82
+2017,emergency,UnitedHealthcare,3,1335.08
+2017,inpatient,Aetna,20,116199.14
+2017,inpatient,"Blue Cross Blue Shield",7,119944.82
+2017,inpatient,"Cigna Health",5,61578.69
+2017,inpatient,Humana,4,24537.78
+2017,inpatient,Medicaid,2,390.71
+2017,inpatient,Medicare,32,142346.10
+2017,inpatient,NO_INSURANCE,56,409417.33
+2017,outpatient,Aetna,7,9179.02
+2017,outpatient,Anthem,28,95519.17
+2017,outpatient,"Blue Cross Blue Shield",26,72648.83
+2017,outpatient,"Cigna Health",23,27891.28
+2017,outpatient,"Dual Eligible",8,1136.84
+2017,outpatient,Humana,31,53165.66
+2017,outpatient,Medicaid,45,88451.58
+2017,outpatient,Medicare,142,165703.69
+2017,outpatient,NO_INSURANCE,142,692181.35
+2017,outpatient,UnitedHealthcare,23,56742.67
+2017,urgentcare,Aetna,6,855.48
+2017,urgentcare,Anthem,2,421.16
+2017,urgentcare,"Blue Cross Blue Shield",3,835.74
+2017,urgentcare,"Cigna Health",2,557.16
+2017,urgentcare,"Dual Eligible",6,855.48
+2017,urgentcare,Humana,8,1412.64
+2017,urgentcare,Medicaid,1,278.58
+2017,urgentcare,Medicare,198,248300.35
+2017,urgentcare,NO_INSURANCE,148,2031629.44
+2017,urgentcare,UnitedHealthcare,11,1976.38
+2017,wellness,Aetna,5,6520.61
+2017,wellness,Anthem,5,5295.48
+2017,wellness,"Blue Cross Blue Shield",10,14358.98
+2017,wellness,"Cigna Health",9,9904.84
+2017,wellness,"Dual Eligible",7,26164.94
+2017,wellness,Humana,7,5980.95
+2017,wellness,Medicaid,5,4651.10
+2017,wellness,Medicare,81,468510.49
+2017,wellness,NO_INSURANCE,32,171406.08
+2017,wellness,UnitedHealthcare,8,8081.70
+2018,ambulatory,Aetna,68,103272.48
+2018,ambulatory,Anthem,22,97381.25
+2018,ambulatory,"Blue Cross Blue Shield",16,88939.62
+2018,ambulatory,"Cigna Health",29,120381.60
+2018,ambulatory,"Dual Eligible",36,51635.95
+2018,ambulatory,Humana,34,157236.54
+2018,ambulatory,Medicaid,47,438007.83
+2018,ambulatory,Medicare,330,415877.40
+2018,ambulatory,NO_INSURANCE,326,1278428.20
+2018,ambulatory,UnitedHealthcare,25,69843.53
+2018,emergency,Aetna,4,12395.33
+2018,emergency,Anthem,8,99540.19
+2018,emergency,"Blue Cross Blue Shield",4,1025.47
+2018,emergency,"Cigna Health",4,738.45
+2018,emergency,"Dual Eligible",3,33899.06
+2018,emergency,Humana,7,1027.06
+2018,emergency,Medicaid,5,19439.06
+2018,emergency,Medicare,142,248913.12
+2018,emergency,NO_INSURANCE,64,707760.60
+2018,emergency,UnitedHealthcare,6,34820.41
+2018,inpatient,Aetna,1,3517.77
+2018,inpatient,Anthem,2,3363.04
+2018,inpatient,"Cigna Health",2,33889.35
+2018,inpatient,"Dual Eligible",3,1863.33
+2018,inpatient,Humana,2,18590.86
+2018,inpatient,Medicaid,2,7484.37
+2018,inpatient,Medicare,34,50482.18
+2018,inpatient,NO_INSURANCE,33,392599.83
+2018,inpatient,UnitedHealthcare,2,2790.78
+2018,outpatient,Aetna,16,13237.60
+2018,outpatient,Anthem,24,80640.71
+2018,outpatient,"Blue Cross Blue Shield",16,45030.13
+2018,outpatient,"Cigna Health",25,59462.31
+2018,outpatient,"Dual Eligible",19,2764.46
+2018,outpatient,Humana,19,21709.98
+2018,outpatient,Medicaid,46,89696.29
+2018,outpatient,Medicare,125,223392.73
+2018,outpatient,NO_INSURANCE,145,660038.16
+2018,outpatient,UnitedHealthcare,45,96933.66
+2018,urgentcare,Aetna,3,699.74
+2018,urgentcare,"Blue Cross Blue Shield",5,848.90
+2018,urgentcare,"Cigna Health",6,1399.48
+2018,urgentcare,"Dual Eligible",3,427.74
+2018,urgentcare,Humana,4,706.32
+2018,urgentcare,Medicare,154,255037.35
+2018,urgentcare,NO_INSURANCE,192,1939520.89
+2018,urgentcare,UnitedHealthcare,10,1561.80
+2018,wellness,Aetna,10,12730.93
+2018,wellness,Anthem,1,1446.35
+2018,wellness,"Blue Cross Blue Shield",9,16184.34
+2018,wellness,"Cigna Health",16,18345.24
+2018,wellness,"Dual Eligible",5,33584.37
+2018,wellness,Humana,5,6799.07
+2018,wellness,Medicaid,6,6053.40
+2018,wellness,Medicare,85,448344.32
+2018,wellness,NO_INSURANCE,31,208390.42
+2018,wellness,UnitedHealthcare,6,6687.02
+2019,ambulatory,Aetna,24,207668.81
+2019,ambulatory,Anthem,22,114947.37
+2019,ambulatory,"Blue Cross Blue Shield",17,18734.28
+2019,ambulatory,"Cigna Health",19,135584.41
+2019,ambulatory,"Dual Eligible",38,31555.63
+2019,ambulatory,Humana,34,91759.91
+2019,ambulatory,Medicaid,69,805971.53
+2019,ambulatory,Medicare,345,402509.41
+2019,ambulatory,NO_INSURANCE,262,707374.22
+2019,ambulatory,UnitedHealthcare,16,152307.31
+2019,emergency,Aetna,4,5444.03
+2019,emergency,Anthem,2,11584.78
+2019,emergency,"Blue Cross Blue Shield",5,21747.53
+2019,emergency,"Dual Eligible",3,38317.52
+2019,emergency,Humana,1,146.18
+2019,emergency,Medicaid,7,75745.71
+2019,emergency,Medicare,163,486812.26
+2019,emergency,NO_INSURANCE,41,550703.22
+2019,emergency,UnitedHealthcare,1,162.72
+2019,inpatient,Aetna,1,146.18
+2019,inpatient,Anthem,2,2702.71
+2019,inpatient,"Blue Cross Blue Shield",3,12266.15
+2019,inpatient,"Dual Eligible",3,3086.93
+2019,inpatient,Humana,2,16283.23
+2019,inpatient,Medicaid,1,247.39
+2019,inpatient,Medicare,69,143766.76
+2019,inpatient,NO_INSURANCE,15,144013.48
+2019,inpatient,UnitedHealthcare,38,67756.17
+2019,outpatient,Aetna,19,45133.21
+2019,outpatient,Anthem,22,30998.38
+2019,outpatient,"Blue Cross Blue Shield",33,48190.87
+2019,outpatient,"Cigna Health",22,48746.50
+2019,outpatient,"Dual Eligible",10,1283.06
+2019,outpatient,Humana,13,24181.28
+2019,outpatient,Medicaid,39,58437.67
+2019,outpatient,Medicare,162,441065.04
+2019,outpatient,NO_INSURANCE,113,534861.71
+2019,outpatient,UnitedHealthcare,23,40722.51
+2019,urgentcare,Aetna,1,278.58
+2019,urgentcare,Anthem,1,142.58
+2019,urgentcare,"Blue Cross Blue Shield",8,1276.64
+2019,urgentcare,"Cigna Health",6,1127.48
+2019,urgentcare,"Dual Eligible",17,27482.39
+2019,urgentcare,Humana,2,421.16
+2019,urgentcare,Medicaid,2,693.16
+2019,urgentcare,Medicare,208,354046.20
+2019,urgentcare,NO_INSURANCE,151,2215450.35
+2019,urgentcare,UnitedHealthcare,1,142.58
+2019,wellness,Aetna,6,7254.72
+2019,wellness,Anthem,5,4905.48
+2019,wellness,"Blue Cross Blue Shield",9,10918.95
+2019,wellness,"Cigna Health",4,5300.30
+2019,wellness,"Dual Eligible",8,35156.19
+2019,wellness,Humana,9,40806.78
+2019,wellness,Medicaid,4,3184.84
+2019,wellness,Medicare,87,455720.93
+2019,wellness,NO_INSURANCE,28,207604.87
+2019,wellness,UnitedHealthcare,8,20458.54
+2020,ambulatory,Aetna,33,197948.75
+2020,ambulatory,Anthem,35,198367.69
+2020,ambulatory,"Blue Cross Blue Shield",18,70617.43
+2020,ambulatory,"Cigna Health",44,221126.26
+2020,ambulatory,"Dual Eligible",166,83970.95
+2020,ambulatory,Humana,35,261720.60
+2020,ambulatory,Medicaid,41,231568.04
+2020,ambulatory,Medicare,365,483119.01
+2020,ambulatory,NO_INSURANCE,441,1013997.75
+2020,ambulatory,UnitedHealthcare,14,46405.43
+2020,emergency,Aetna,4,5618.43
+2020,emergency,Anthem,3,649617.72
+2020,emergency,"Blue Cross Blue Shield",4,1081.53
+2020,emergency,"Cigna Health",5,10911.92
+2020,emergency,"Dual Eligible",6,61739.20
+2020,emergency,Humana,4,39612.61
+2020,emergency,Medicaid,9,20090.20
+2020,emergency,Medicare,148,220884.62
+2020,emergency,NO_INSURANCE,50,508364.09
+2020,emergency,UnitedHealthcare,1,155.73
+2020,inpatient,Aetna,1,13931.98
+2020,inpatient,Anthem,1,297.40
+2020,inpatient,"Blue Cross Blue Shield",7,24608.11
+2020,inpatient,"Cigna Health",7,46393.97
+2020,inpatient,"Dual Eligible",9,261145.41
+2020,inpatient,Medicaid,4,19543.84
+2020,inpatient,Medicare,29,546137.30
+2020,inpatient,NO_INSURANCE,12,72635.33
+2020,inpatient,UnitedHealthcare,2,27021.73
+2020,outpatient,Aetna,29,41082.07
+2020,outpatient,Anthem,16,19483.08
+2020,outpatient,"Blue Cross Blue Shield",29,32902.99
+2020,outpatient,"Cigna Health",28,73386.66
+2020,outpatient,"Dual Eligible",13,18729.45
+2020,outpatient,Humana,22,27949.40
+2020,outpatient,Medicaid,39,56201.94
+2020,outpatient,Medicare,185,546998.23
+2020,outpatient,NO_INSURANCE,122,881419.90
+2020,outpatient,UnitedHealthcare,14,46895.97
+2020,urgentcare,Anthem,4,570.32
+2020,urgentcare,"Blue Cross Blue Shield",9,1419.22
+2020,urgentcare,"Cigna Health",6,1127.48
+2020,urgentcare,"Dual Eligible",2,285.16
+2020,urgentcare,Humana,4,1114.32
+2020,urgentcare,Medicare,181,582008.69
+2020,urgentcare,NO_INSURANCE,157,1858315.63
+2020,urgentcare,UnitedHealthcare,2,285.16
+2020,wellness,Aetna,7,9850.62
+2020,wellness,Anthem,7,6757.26
+2020,wellness,"Blue Cross Blue Shield",4,2911.37
+2020,wellness,"Cigna Health",10,38413.45
+2020,wellness,"Dual Eligible",6,31837.13
+2020,wellness,Humana,6,7756.10
+2020,wellness,Medicaid,4,4855.60
+2020,wellness,Medicare,79,460577.09
+2020,wellness,NO_INSURANCE,31,196519.03
+2020,wellness,UnitedHealthcare,5,5791.61
+2021,ambulatory,Aetna,24,157973.23
+2021,ambulatory,Anthem,23,90117.13
+2021,ambulatory,"Blue Cross Blue Shield",27,236573.32
+2021,ambulatory,"Cigna Health",22,114179.43
+2021,ambulatory,"Dual Eligible",95,33738.33
+2021,ambulatory,Humana,31,293438.33
+2021,ambulatory,Medicaid,41,454524.66
+2021,ambulatory,Medicare,562,585004.29
+2021,ambulatory,NO_INSURANCE,456,918072.19
+2021,ambulatory,UnitedHealthcare,22,66002.24
+2021,emergency,Aetna,3,17733.55
+2021,emergency,Anthem,5,16426.10
+2021,emergency,"Blue Cross Blue Shield",2,292.36
+2021,emergency,"Cigna Health",3,5719.40
+2021,emergency,"Dual Eligible",4,21849.71
+2021,emergency,Humana,3,574.54
+2021,emergency,Medicaid,4,17334.48
+2021,emergency,Medicare,146,199630.69
+2021,emergency,NO_INSURANCE,47,720919.71
+2021,emergency,UnitedHealthcare,4,10441.95
+2021,inpatient,Aetna,2,27090.47
+2021,inpatient,Anthem,1,146.18
+2021,inpatient,"Blue Cross Blue Shield",2,2867.95
+2021,inpatient,"Cigna Health",3,2921.17
+2021,inpatient,"Dual Eligible",1,5934.98
+2021,inpatient,Humana,1,313.49
+2021,inpatient,Medicaid,3,2915.38
+2021,inpatient,Medicare,29,316862.69
+2021,inpatient,NO_INSURANCE,11,29400.36
+2021,inpatient,UnitedHealthcare,2,2682.35
+2021,outpatient,Aetna,88,35491.11
+2021,outpatient,Anthem,57,42743.21
+2021,outpatient,"Blue Cross Blue Shield",102,59111.34
+2021,outpatient,"Cigna Health",76,49980.26
+2021,outpatient,"Dual Eligible",36,9880.30
+2021,outpatient,Humana,79,73883.24
+2021,outpatient,Medicaid,88,81998.51
+2021,outpatient,Medicare,547,460781.46
+2021,outpatient,NO_INSURANCE,275,865328.38
+2021,outpatient,UnitedHealthcare,70,32870.33
+2021,urgentcare,Aetna,2,421.16
+2021,urgentcare,Anthem,1,278.58
+2021,urgentcare,"Blue Cross Blue Shield",6,991.48
+2021,urgentcare,"Dual Eligible",8,1708.04
+2021,urgentcare,Humana,9,1419.22
+2021,urgentcare,Medicaid,1,142.58
+2021,urgentcare,Medicare,216,638253.06
+2021,urgentcare,NO_INSURANCE,134,1713417.84
+2021,urgentcare,UnitedHealthcare,1,142.58
+2021,wellness,Aetna,8,7079.67
+2021,wellness,Anthem,6,7885.28
+2021,wellness,"Blue Cross Blue Shield",6,5704.27
+2021,wellness,"Cigna Health",9,16389.73
+2021,wellness,"Dual Eligible",7,27394.82
+2021,wellness,Humana,4,29161.17
+2021,wellness,Medicaid,3,2751.15
+2021,wellness,Medicare,79,455628.15
+2021,wellness,NO_INSURANCE,30,201099.61
+2021,wellness,UnitedHealthcare,3,3614.81
+2022,ambulatory,Aetna,2,8451.51
+2022,ambulatory,Anthem,1,10818.67
+2022,ambulatory,"Blue Cross Blue Shield",2,30249.73
+2022,ambulatory,"Cigna Health",2,171.10
+2022,ambulatory,"Dual Eligible",23,4538.79
+2022,ambulatory,Medicaid,4,40320.71
+2022,ambulatory,Medicare,53,40634.87
+2022,ambulatory,NO_INSURANCE,32,76633.54
+2022,ambulatory,UnitedHealthcare,2,228.13
+2022,emergency,Humana,1,149.54
+2022,emergency,Medicaid,1,8242.86
+2022,emergency,Medicare,14,63096.09
+2022,emergency,NO_INSURANCE,2,53263.97
+2022,inpatient,Aetna,1,245.33
+2022,inpatient,Medicare,3,2726.90
+2022,outpatient,Aetna,3,8621.04
+2022,outpatient,Anthem,2,5980.73
+2022,outpatient,Humana,1,132.34
+2022,outpatient,Medicaid,2,2666.51
+2022,outpatient,Medicare,11,37254.66
+2022,outpatient,NO_INSURANCE,17,86045.05
+2022,outpatient,UnitedHealthcare,1,278.58
+2022,urgentcare,Aetna,1,142.58
+2022,urgentcare,Humana,1,142.58
+2022,urgentcare,Medicare,14,52006.01
+2022,urgentcare,NO_INSURANCE,10,106584.87
+2022,urgentcare,UnitedHealthcare,2,285.16
+2022,wellness,"Blue Cross Blue Shield",4,4290.03
+2022,wellness,Humana,1,921.58
+2022,wellness,Medicare,4,44715.33
+2022,wellness,NO_INSURANCE,3,1635.27

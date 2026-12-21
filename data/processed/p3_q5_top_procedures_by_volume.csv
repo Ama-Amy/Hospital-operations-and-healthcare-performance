@@ -1,0 +1,11 @@
+code,description,times_performed,pct_of_all_lines,avg_base_cost
+710824005,"Assessment of health and social care needs (procedure)",4596,9.6,431.00
+385763009,"Hospice care (regime/therapy)",4098,8.6,431.00
+171207006,"Depression screening (procedure)",3614,7.6,431.00
+454711000124102,"Depression screening using Patient Health Questionnaire Two-Item score (procedure)",3614,7.6,431.00
+428211000124100,"Assessment of substance use (procedure)",2906,6.1,431.00
+265764009,"Renal dialysis (procedure)",2746,5.8,1004.09
+762993000,"Assessment using Morse Fall Scale (procedure)",2422,5.1,431.00
+710841007,"Assessment of anxiety (procedure)",2288,4.8,431.00
+430193006,"Medication Reconciliation (procedure)",2284,4.8,509.12
+713106006,"Screening for drug abuse (procedure)",1484,3.1,431.00
