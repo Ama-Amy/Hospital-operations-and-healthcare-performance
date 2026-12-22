@@ -4,6 +4,13 @@ A SQL, Python, Excel and Power BI analysis of hospital activity, cost, payers, p
 
 ![Dashboard](visuals/p3_dashboard.png)
 
+### Key results
+
+- **Cost is concentrated:** the top 10% of encounters carry 66.6% of total cost.
+- **The uninsured drive cost:** 31.6% of encounters but about 48% of cost.
+- **Urgent care stands out:** 23.0% of cost from 13.1% of encounters, with the highest 30-day return rate (75.2%).
+- **The outlook is a floor:** the back-test under-predicted by about 36%, so plan for 1,786 encounters (high case), not 1,454.
+
 ---
 
 ## Table of Contents
