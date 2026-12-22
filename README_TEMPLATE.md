@@ -1,30 +1,20 @@
-# [Project Title]
-> *One sentence. What did you analyze, build, or solve - and why does it matter?*
+# Hospital Operations & Healthcare Performance
 
----
+A SQL, Python, Excel and Power BI analysis of hospital activity, cost, payers, procedures and repeat visits, January 2011 to February 2022, written up for a hospital management team.
 
-## ⚙️ Project Type Flags
-> *Check what applies. This helps reviewers and collaborators understand the nature of the work at a glance. Delete this block before publishing.*
-
-- [ ] Exploratory Data Analysis (EDA)
-- [ ] SQL Analysis / Querying
-- [ ] Dashboard / Data Visualization
-- [ ] Data Pipeline / ETL
-- [ ] Predictive Modelling / Machine Learning
-- [ ] Data Cleaning / Wrangling
-- [ ] End-to-End (multiple of the above)
-- [ ] Other: ___________
+![Dashboard](visuals/p3_dashboard.png)
 
 ---
 
 ## Table of Contents
+
 1. [Project Overview](#1-project-overview)
 2. [Objectives](#2-objectives)
 3. [Project Scope & Tools](#3-project-scope--tools)
 4. [Repository Structure](#4-repository-structure)
 5. [Data Workflow](#5-data-workflow)
 6. [Data Model & Schema](#6-data-model--schema)
-7. [ERD - Entity Relationship Diagram](#7-erd--entity-relationship-diagram) *(SQL projects)*
+7. [ERD - Entity Relationship Diagram](#7-erd---entity-relationship-diagram)
 8. [Analysis & Metrics](#8-analysis--metrics)
 9. [Key Insights](#9-key-insights)
 10. [Recommendations](#10-recommendations)
@@ -37,494 +27,154 @@
 
 ## 1. Project Overview
 
-<!--
-  Write 3–5 sentences in plain language.
-  Cover: context → problem → approach → outcome.
-  Read it out loud. If it sounds like a form - rewrite it.
+A hospital management team wants to understand how busy the hospital has been, what it costs, who pays, which procedures dominate and how often patients come back. This project answers those questions from one hospital organization's records: 27,891 encounters, 974 patients and 47,701 procedure lines.
 
-  WHAT GOOD LOOKS LIKE:
-  "A mid-size retail business was seeing inconsistent revenue across
-  its regional stores but couldn't identify the root cause. This project
-  explored 18 months of transaction data across five regions to determine
-  whether underperformance was driven by sales volume, pricing, or return
-  rates. The analysis revealed that one region's gap was almost entirely
-  explained by an unusually high return rate on a single product category -
-  a finding invisible in the company's top-level reporting."
+The hospital is not named. The data covers a single organization, so every figure refers to "the hospital".
 
-  WHAT TO AVOID:
-  "This project analyzes sales data to find trends and insights."
-  (Too vague. Could describe 10,000 projects. Describes none of them.)
--->
-
-**Context:** [The business, research, or personal situation that motivated this project.]
-
-**Problem Statement:** [The specific question or challenge you were addressing.]
-
-**Approach:** [In 1–2 sentences - how did you tackle it?]
-
-**Outcome:** [What did you produce or discover?]
-
----
+**Data privacy:** raw files and any patient-level extract are kept private and are not in this repository. Only aggregated results, charts and screenshots are published.
 
 ## 2. Objectives
 
-<!--
-  Write objectives that are specific enough to succeed or fail.
-  Use action-oriented verbs: Identify, Determine, Quantify, Build, Evaluate.
+The brief asks for seven answers and three recommendations that management could act on next quarter, each tied to a number.
 
-  WHAT GOOD LOOKS LIKE:
-  ✅ "Determine whether customer churn rate correlates with support ticket volume."
-  ✅ "Identify the top three revenue-driving product categories across all regions."
-  ✅ "Build a reproducible pipeline that ingests and cleans daily sales exports."
-
-  WHAT TO AVOID:
-  ❌ "Explore the data."
-  ❌ "Gain insights."
-  ❌ "Understand trends."
-  (These can't fail - which means they can't succeed either.)
--->
-
-- **Primary Objective:** [The main thing you set out to do]
-- **Secondary Objective 1:** [Supporting goal]
-- **Secondary Objective 2:** [Supporting goal]
-- **Secondary Objective 3:** [Remove if not applicable]
-
-> 💡 *Every analysis decision in this project traces back to one of these objectives.*
-
----
+1. **Activity trend:** how many encounters and patients each month and year, and how has that changed?
+2. **Service mix:** which encounter types account for the most activity, and has the mix shifted?
+3. **Cost:** how do total and average cost per encounter move over time, and which encounter types drive cost?
+4. **Payers:** who pays for care, and how do cost and coverage differ by payer?
+5. **Procedures:** which are performed most often, and which cost the most?
+6. **Repeat visits:** how often do patients return within 30 days, and does it differ by encounter type?
+7. **Outlook:** what activity should the hospital plan for over the next six months, and how reliable is that estimate?
 
 ## 3. Project Scope & Tools
 
-### Scope
+| Tool | Used for |
+|---|---|
+| MySQL | Database build, typed tables with keys, reporting view, data-quality checks and eight analysis queries |
+| Python (pandas, Jupyter) | Data profile, cost-spread analysis, seasonality check, six-month outlook with back-test |
+| Excel | Control Totals sheet and two pivot tables |
+| Power BI | One-page dashboard: five measures, year and class slicers |
 
-<!--
-  WHAT GOOD LOOKS LIKE:
-  In Scope: "Transaction-level data for Regions A–E, Jan 2023–Jun 2024.
-             Analysis covers revenue, return rates, and product category performance."
-  Out of Scope: "Customer demographics and marketing spend data were excluded -
-                 demographic data was incomplete for two regions, and marketing
-                 data sits in a separate system outside this engagement."
-
-  WHAT TO AVOID:
-  ❌ Leaving Out of Scope blank. This is the section that protects your credibility.
-     If you don't define the fence, reviewers assume you missed things.
--->
-
-| Dimension | Details |
-|-----------|---------|
-| **In Scope** | [What is included - data sources, time periods, segments] |
-| **Out of Scope** | [What you explicitly excluded - and a brief reason why] |
-| **Time Period** | [Date range of the data or the project itself] |
-| **Granularity** | [Unit of analysis - row-level, daily aggregates, per-user, etc.] |
-
-### Tools & Technologies
-
-<!--
-  List only what you actually used on this project.
-  This is not your skills section - it's the project's technical context.
--->
-
-| Category | Tool(s) Used |
-|----------|-------------|
-| Data Storage | [e.g., PostgreSQL, CSV files, BigQuery, S3] |
-| Data Processing | [e.g., Python, R, SQL, Excel, dbt] |
-| Analysis | [e.g., pandas, dplyr, custom SQL queries] |
-| Visualization | [e.g., Matplotlib, Tableau, Power BI, Looker] |
-| Version Control | [e.g., Git / GitHub] |
-| Documentation | [e.g., Markdown, Notion] |
-| Other | [Any additional tools] |
-
----
+**In scope:** January 2011 to February 2022, one hospital organization.
+**Out of scope:** patient-level modelling, clinical outcomes, and any data not in the supplied tables.
 
 ## 4. Repository Structure
 
 ```
-[project-root]/
-│
-├── data/
-│   ├── raw/                  # Original, unmodified source data - never edited
-│   ├── processed/            # Cleaned and transformed data
-│   └── external/             # Reference data, lookup tables, third-party files
-│
-├── notebooks/                # Jupyter, R Markdown, or Colab notebooks
-│
-├── scripts/                  # Reusable .py, .R, or .sh processing files
-│
-├── queries/                  # SQL files (retain this folder for SQL-heavy projects)
-│   ├── exploratory/          # Ad-hoc or investigative queries
-│   ├── transformations/      # Cleaning and reshaping logic
-│   └── final/                # Production-ready or presentation queries
-│
-├── reports/                  # Final outputs: PDFs, slide decks, Word docs
-│
-├── visuals/                  # Exported charts, dashboard screenshots, ERD diagrams
-│
-├── docs/                     # Data dictionaries, schema notes, reference material
-│
-├── project_metadata.yml      # Machine-readable metadata (optional)
-└── README.md                 # You are here
+.
+├── data/            # aggregate CSVs only (no raw data, no patient-level extract)
+├── docs/            # p3_memo.pdf and supporting documentation
+├── notebooks/       # p3_analysis.ipynb and HTML export
+├── queries/         # p3_queries.sql
+├── reports/            # p3_report.pdf, p3_analysis.xlsx
+├── scripts/
+├── visuals/         # charts and dashboard screenshots
+├── .gitignore
+├── project_metadata.yml
+├── requirements.txt
+└── README.md
 ```
 
-> ⚠️ *Delete folders you didn't use. An empty folder is worse than no folder.*
-> SQL-heavy projects: keep `queries/`. Analysis-only projects: keep `notebooks/`. Both? Keep both.
-
----
+Raw CSVs, the SQL database dump, the patient-level export and the Power BI file (`.pbix`) stay in a private folder outside this repository and are excluded in `.gitignore`.
 
 ## 5. Data Workflow
 
-<!--
-  Show how data moved through your project - from source to output.
-  Every transformation decision should be traceable here.
+1. **Load:** raw CSVs loaded into MySQL staging tables (`stg_` text tables).
+2. **Type:** staging tables converted to typed tables with primary and foreign keys.
+3. **Model:** view `v_encounter_fact` built with one row per encounter, procedures counted per encounter.
+4. **Check:** duplicate keys, orphan rows, date logic, zero-cost rows and the cost effect of joining procedures.
+5. **Analyse:** eight SQL queries, five Python tasks and two Excel tasks.
+6. **Reconcile:** control totals compared across SQL, Python and Excel.
+7. **Report:** Power BI dashboard and one-page memo.
 
-  WHAT GOOD LOOKS LIKE:
-  1. Source: "Monthly CSV exports pulled from the internal POS system.
-              Five files, one per region, covering Jan 2023–Jun 2024."
-  2. Ingestion: "Loaded into Python using pandas. Files concatenated into
-                 a single dataframe (approx. 340,000 rows)."
-  3. Cleaning: "Removed 1.2% of rows with null transaction IDs.
-                Standardised date formats across regional files.
-                Resolved product category naming inconsistencies (3 variants → 1)."
-  4. Transformation: "Created a returns_rate field at product-category level.
-                      Aggregated to weekly and regional grain for trend analysis."
-  5. Analysis: "Descriptive statistics, regional comparison, return rate
-                segmentation by product category."
-  6. Output: "Summary report (PDF), annotated notebook, processed CSV."
+**Control totals (SQL = Python = Excel):**
 
-  WHAT TO AVOID:
-  ❌ "Data was cleaned and analysed." (No chain. No decisions. No trust.)
--->
-
-```
-[Data Source(s)]
-      ↓
-[Ingestion / Collection Method]
-      ↓
-[Cleaning & Transformation]
-      ↓
-[Analysis / Modelling / Querying]
-      ↓
-[Output / Visualisation / Reporting]
-```
-
-1. **Source:** [Where did the data come from? Format, size, access method.]
-2. **Ingestion:** [How was it brought in?]
-3. **Cleaning:** [What issues did you find and fix?]
-4. **Transformation:** [What new fields, aggregations, or structures did you create?]
-5. **Analysis:** [What methods - statistical, visual, query-based, model-based?]
-6. **Output:** [What form do the results take?]
-
----
+| Measure | Value |
+|---|---|
+| Encounters | 27,891 |
+| Patients | 974 |
+| Total claim cost | 101,514,375.52 |
+| Procedure lines | 47,701 |
 
 ## 6. Data Model & Schema
 
-<!--
-  Define your fields so that someone reading your analysis can follow along
-  without digging through your code.
+| Table | Rows |
+|---|---|
+| payers | 10 |
+| organizations | 1 |
+| patients | 974 |
+| encounters | 27,891 |
+| procedures | 47,701 |
 
-  WHAT GOOD LOOKS LIKE (one row example):
-  | transaction_id | string | Unique identifier per sales transaction | TXN-00482 |
-  | return_flag    | boolean | Whether the transaction included a return | TRUE |
-  | region_code    | string | Two-letter identifier for store region | "NE" |
+`v_encounter_fact` joins encounters to payers and counts procedures per encounter. Procedures are aggregated per encounter **before** joining, because a direct join of encounters to procedures produces 60,922 rows and inflates total cost by 3.9 times.
 
-  WHAT TO AVOID:
-  ❌ Skipping this section because "the field names are self-explanatory."
-     They're not. Not to a reviewer. Not to you in six months.
-
-  📌 FOR SQL PROJECTS: If you have multiple tables, create one block per table.
-     Describe join keys and relationships here. Your ERD (Section 7) will
-     visualise what this section describes in text.
-
-  📌 FOR NON-SQL PROJECTS: Describe the shape of your dataset informally
-     if a formal schema doesn't apply. Even one paragraph is more helpful than nothing.
--->
-
-### Dataset / Table: `[name]`
-
-| Field Name | Data Type | Description | Example Value |
-|------------|-----------|-------------|---------------|
-| `[field_1]` | [string / int / date / float / boolean] | [What this field represents] | [Non-sensitive example] |
-| `[field_2]` | [string / int / date / float / boolean] | [What this field represents] | [Non-sensitive example] |
-| `[field_3]` | [string / int / date / float / boolean] | [What this field represents] | [Non-sensitive example] |
-
-> **Row count (approx.):** [X rows]
-> **Date range:** [Start] – [End]
-> **Key join / relationship:** [e.g., `orders.customer_id` → `customers.id`]
-
-*Add additional table blocks as needed for multi-table projects.*
-
----
+**Data source:** [to be recorded: who supplied the data, and the licence]. The source files came without a README or licence, so public release depends on recording this.
 
 ## 7. ERD - Entity Relationship Diagram
-### *(Primarily for SQL Projects - remove this section if not applicable)*
 
-<!--
-  An ERD shows how your tables connect to each other visually.
-  It is the fastest way for a reviewer to understand the data structure
-  of a SQL project without reading every query.
+![ERD](visuals/p3_erd.png)
 
-  HOW TO INCLUDE YOUR ERD:
-  Option A - Image embed (most common):
-    Export your ERD from dbdiagram.io, DBeaver, Lucidchart, or similar.
-    Save to /visuals/erd.png and reference it below.
-
-  Option B - dbdiagram.io code block (version-controllable):
-    Paste your schema definition code directly in the fenced block below.
-    Anyone can paste it into dbdiagram.io to regenerate the visual.
-
-  Option C - Mermaid diagram (renders natively in GitHub):
-    Use the mermaid code block syntax below.
-    GitHub will render this as a diagram automatically.
-
-  PICK ONE. Don't use all three. Delete the options you don't use.
--->
-
-### Option A - Embedded Image
-![ERD Diagram](visuals/erd.png)
-*[Brief caption: e.g., "Three-table schema - orders, customers, and products joined on shared IDs."]*
-
----
-
-### Option B - dbdiagram.io Schema Definition
-```
-Table orders {
-  order_id    int     [pk]
-  customer_id int     [ref: > customers.customer_id]
-  product_id  int     [ref: > products.product_id]
-  order_date  date
-  amount      float
-}
-
-Table customers {
-  customer_id int  [pk]
-  region_code string
-  signup_date date
-}
-
-Table products {
-  product_id   int    [pk]
-  category     string
-  unit_price   float
-}
-```
-*Paste this into [dbdiagram.io](https://dbdiagram.io) to view the visual.*
-
----
-
-### Option C - Mermaid Diagram *(renders on GitHub)*
-```mermaid
-erDiagram
-    ORDERS {
-        int order_id PK
-        int customer_id FK
-        int product_id FK
-        date order_date
-        float amount
-    }
-    CUSTOMERS {
-        int customer_id PK
-        string region_code
-        date signup_date
-    }
-    PRODUCTS {
-        int product_id PK
-        string category
-        float unit_price
-    }
-    ORDERS ||--o{ CUSTOMERS : "placed by"
-    ORDERS ||--o{ PRODUCTS : "contains"
-```
-
----
-
-**Table Relationships Summary:**
-
-| Relationship | Join Key | Type |
-|-------------|----------|------|
-| `orders` → `customers` | `customer_id` | Many-to-One |
-| `orders` → `products` | `product_id` | Many-to-One |
-| [Add rows as needed] | | |
-
----
+Encounters link to patients, payers and organizations; procedures link to encounters and patients.
 
 ## 8. Analysis & Metrics
 
-<!--
-  Explain what you measured and how - before you share what you found.
+**SQL (8 tasks):** data-quality checks, activity by year and month, class mix, payer breakdown, cost by class, top procedures, 30-day returns, and the reporting view.
 
-  WHAT GOOD LOOKS LIKE:
-  Metric: "Customer Return Rate"
-  Definition: "Number of transactions flagged as returns divided by total
-               transactions, calculated at product-category and regional grain."
-  Why It Matters: "Return rate - not sales volume - was hypothesised to
-                  explain regional revenue gaps. This metric tests that hypothesis."
+**Python (5 tasks):** data profile, cost distribution and concentration, seasonality check, six-month outlook with a back-test over February 2021 to January 2022, and cleanup.
 
-  WHAT TO AVOID:
-  ❌ Defining a metric only in code: SUM(returns) / COUNT(transaction_id)
-     That's an implementation. Write the plain-language definition here.
-     Both belong in your project - the definition in the README,
-     the implementation in the code.
--->
+**Excel (2 tasks):** a Control Totals sheet (three Match checks) and two pivots: year by encounter class, and cost by payer.
 
-### Analytical Approach
+**Power BI dashboard measures:** Encounters, Patients, Total Cost, Average Cost per Encounter, Encounters per Patient. Slicers: Year and Encounter class.
 
-[Describe how you approached the analysis. Were you exploring patterns? Testing a hypothesis? Building and validating a pipeline? Be honest about your method - exploratory work is valid, just call it that.]
-
-### Key Metrics Defined
-
-| Metric | Plain-Language Definition | Why It Matters |
-|--------|--------------------------|----------------|
-| `[Metric 1]` | [What it measures, in one sentence] | [What decision or question it answers] |
-| `[Metric 2]` | [What it measures, in one sentence] | [What decision or question it answers] |
-| `[Metric 3]` | [What it measures, in one sentence] | [What decision or question it answers] |
-
-### Methods Used
-
-- [e.g., Descriptive statistics - distribution, central tendency, outlier detection]
-- [e.g., Trend analysis across [time period]]
-- [e.g., Segmentation / group comparison by [dimension]]
-- [e.g., Correlation analysis between [variable A] and [variable B]]
-- [e.g., SQL window functions for [specific aggregation]]
-- [e.g., Custom aggregation or transformation logic in [tool]]
-
----
+![Cost concentration](visuals/p3_cost_concentration.png)
+![Forecast](visuals/p3_forecast.png)
 
 ## 9. Key Insights
 
-<!--
-  Findings + implications. Not just what happened - what it means.
-
-  WHAT GOOD LOOKS LIKE:
-  ✅ "Return rates, not sales volume, explain Region A's underperformance.
-      Region A's return rate on home goods was 34% - more than double the
-      company average. Revenue was not lost at the point of sale; it was
-      lost post-sale through refunds. This points to a fulfilment or
-      product quality issue specific to that region, not a demand problem."
-
-  WHAT TO AVOID:
-  ❌ "Region A had lower revenue than other regions in Q4."
-     (That's an observation. It describes what happened.
-      An insight says what it means and where to look next.)
-
-  Aim for 3–6 insights. Quality over quantity.
--->
-
-**Insight 1: [Short descriptive headline]**
-[What you found + what it suggests. One short paragraph.]
-
-**Insight 2: [Short descriptive headline]**
-[What you found + what it suggests.]
-
-**Insight 3: [Short descriptive headline]**
-[What you found + what it suggests.]
-
-**Insight 4 (if applicable): [Short descriptive headline]**
-[What you found + what it suggests.]
-
----
+- **Activity:** encounters grew from 1,336 in 2011 to a 2014 peak of 3,885, fell 36.4% in 2015 and reached 3,530 in 2021. February and March 2014 make up 42% of 2014.
+- **Service mix:** ambulatory 44.9%, outpatient 22.6%, urgent care 13.1%, emergency 8.3%, wellness 6.9%, inpatient 4.1%. The mix shifted in 2011, 2014 and 2021.
+- **Cost:** the average claim is 3,640 against a median of 279. The top 10% of encounters carry 66.6% of cost and the top 20% carry 89.9%. Ambulatory and urgent care carry 58.7% of cost.
+- **Payers:** uninsured patients are 31.6% of encounters and about 48% of cost; Medicare is 40.8% of encounters and about 24% of cost.
+- **Procedures:** the most frequent is the assessment of health and social care needs (4,596 lines). Electrical cardioversion is the biggest spend (1,383 lines, about 35.8M base cost).
+- **Repeat visits:** 30-day return rates run from 75.2% (urgent care) to 22.5% (wellness).
+- **Outlook:** 1,454 encounters expected from February to July 2022 (central case), 1,786 in the high case. The back-test under-predicted by about 36% in total, so the estimate is a floor.
 
 ## 10. Recommendations
 
-<!--
-  Action-oriented. Addressed to a real audience.
-  Tied explicitly to the insight that supports each one.
+1. **Plan capacity at the high case.** Staff for 1,786 encounters over February to July 2022, not 1,454, because the back-test came in about 36% low.
+2. **Review the uninsured pathway.** It produces about 48% of cost from 31.6% of encounters, so enrolment and financial counselling there have the largest cost effect.
+3. **Set a follow-up target for urgent care.** It is 13.1% of encounters but 23.0% of cost, averages 6,369 per encounter and has the highest 30-day return rate (75.2%).
 
-  WHAT GOOD LOOKS LIKE:
-  Priority: High
-  Recommendation: "Conduct a fulfilment audit for home goods deliveries
-                   in Region A - specifically investigating whether returns
-                   correlate with a particular warehouse, carrier, or SKU batch."
-  Based On: Insight 1 - return rate anomaly in Region A
-  Owner: Operations / Supply Chain team
-
-  WHAT TO AVOID:
-  ❌ "Improve the return rate."
-     (Not actionable. Doesn't say who, how, or where to start.)
-  ❌ "Further analysis is needed."
-     (This is a placeholder, not a recommendation.)
--->
-
-| Priority | Recommendation | Based On | Suggested Owner |
-|----------|---------------|----------|-----------------|
-| High | [Specific, actionable step] | [Insight it comes from] | [Who should act] |
-| Medium | [Specific, actionable step] | [Insight it comes from] | [Who should act] |
-| Low | [Exploratory or longer-term suggestion] | [Insight it comes from] | [Who should act] |
-
----
+The one-page memo is in `docs/p3_memo.pdf`.
 
 ## 11. Assumptions & Limitations
 
-<!--
-  WHAT GOOD LOOKS LIKE:
-  Assumption: "Transaction records were assumed to be complete for all five regions.
-               No validation was performed against source system record counts."
-  Limitation: "The analysis cannot distinguish between returns initiated by
-               the customer vs. returns initiated by the business (e.g., recalls).
-               If business-initiated returns are concentrated in Region A, the
-               return rate finding may reflect a policy decision, not a quality issue."
-
-  WHAT TO AVOID:
-  ❌ Leaving this section blank or writing "None known."
-     Every project has limitations. Documenting them is a sign of
-     analytical maturity - not a confession of failure.
--->
-
-### Assumptions
-- [What did you treat as true without being able to verify?]
-- [What simplifications did you make for scope or feasibility?]
-- [What domain rules or definitions did you accept as given?]
-
-### Limitations
-- [What gaps exist in the data?]
-- [What analysis was out of scope but could affect interpretation?]
-- [What would a more rigorous version of this project include?]
-- [Are there known biases in the data source or collection method?]
-
-> *The goal here is pre-emptive Q&A. What would a thoughtful skeptic push back on? Document the answer here, before they ask.*
-
----
+- **Dates are not fully reliable.** 22,328 of 47,701 procedure lines (47%) start after their encounter ended, 53 encounters fall more than a day after a recorded death, and 222 encounters overlap the previous one. Return rates and the outlook rest on encounter dates, so treat them as indicative.
+- February 2022 has 1 encounter, so it is excluded from trends. 2022 is a partial year.
+- 75 encounters last over 24 hours, and 89 have zero cost.
+- Six payers show about 0% coverage, which looks like a data quirk.
+- Depression screening appears under two codes with the same count.
+- Seasonality is weak: March, May and November run 7 to 11% above a typical month, and all other months are within 3%.
+- The outlook is a trend estimate from historical activity, not a clinical or financial forecast.
 
 ## 12. Future Enhancements
 
-<!--
-  WHAT GOOD LOOKS LIKE:
-  ✅ "Automate the monthly data pull from the POS export folder using
-      a scheduled Python script, replacing the current manual process."
-  ✅ "Expand the return rate analysis to include carrier-level data,
-      which was unavailable in this dataset but exists in the logistics system."
-
-  WHAT TO AVOID:
-  ❌ "Add a machine learning model."
-     (Vague, and disconnected from the actual findings of this project.)
-  ❌ Listing aspirational features that don't follow logically from the work.
--->
-
-- [ ] [Enhancement 1 - specific and traceable to a real gap in this project]
-- [ ] [Enhancement 2]
-- [ ] [Enhancement 3]
-- [ ] [Enhancement 4]
-
----
+- Refresh the data and re-run the back-test as new months arrive.
+- Break the outlook down by encounter class.
+- Investigate the February to March 2014 surge and the spring 2021 surge with the hospital.
+- Add a cost-per-payer coverage view once the coverage quirk is explained.
 
 ## 13. Deliverables
 
-| Deliverable | Description | Location |
-|-------------|-------------|----------|
-| [Name] | [What it contains] | [`/path/to/file`] |
-| [Name] | [What it contains] | [`/path/to/file`] |
-| [Name] | [What it contains] | [`/path/to/file`] |
-
----
+| File | Contents |
+|---|---|
+| `queries/p3_queries.sql` | Database setup, the view and all queries, each commented |
+| `p3_analysis.xlsx` | Control Totals sheet and pivots |
+| `notebooks/p3_analysis.ipynb` (+ HTML export) | Profile, cost analysis, seasonality check, six-month outlook with its test error; no patient-level rows |
+| `reports/p3_report.pdf` | One-page Power BI dashboard export (the `.pbix` stays private) |
+| `docs/p3_memo.pdf` | One page: seven answers, three recommendations, one data limitation |
 
 ## 14. Author
 
-**[Your Name]**
-[Your role or title - current or target]
-
-- 🔗 [LinkedIn URL]
-- 💼 [Portfolio or GitHub profile URL]
-- 📧 [Email - optional]
-
----
-
-*Last updated: [Month YYYY]*
-*If this template helped you, consider starring the repository.*
+**Chiamaka Ijezie** | Data Analyst
+GitHub: [Ama-Amy](https://github.com/Ama-Amy)
+[LinkedIn / portfolio link]
