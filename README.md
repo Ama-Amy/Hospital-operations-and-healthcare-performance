@@ -182,7 +182,15 @@ The one-page memo is in `docs/p3_memo.pdf`.
 
 ## 14. Author
 
-**Chiamaka Ijezie** | Data Analyst
-GitHub: [Ama-Amy](https://github.com/Ama-Amy)
-[LinkedIn / [portfolio link](https://www.linkedin.com/in/chiamaka-vanessa-ijezie-techieuj/)]
+**Chiamaka Ijezie**
+
+Data Analyst
+
+- 🔗 [LinkedIn](https://www.linkedin.com/in/chiamaka-vanessa-ijezie-techieuj/)
+- 💼 [GitHub](https://github.com/Ama-Amy)
+
+---
+
+*Last updated: December 2026*
+
 
