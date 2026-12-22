@@ -35,7 +35,7 @@ The hospital is not named. The data covers a single organization, so every figur
 
 ## 2. Objectives
 
-The brief asks for seven answers and three recommendations that management could act on next quarter, each tied to a number.
+The brief, written by the author with an AI assistant acting as the hospital executive, asks for seven answers and three recommendations that management could act on next quarter, each tied to a number.
 
 1. **Activity trend:** how many encounters and patients each month and year, and how has that changed?
 2. **Service mix:** which encounter types account for the most activity, and has the mix shifted?
@@ -107,7 +107,7 @@ Raw CSVs, the SQL database dump, the patient-level export and the Power BI file 
 
 `v_encounter_fact` joins encounters to payers and counts procedures per encounter. Procedures are aggregated per encounter **before** joining, because a direct join of encounters to procedures produces 60,922 rows and inflates total cost by 3.9 times.
 
-**Data source:** [to be recorded: who supplied the data, and the licence]. The source files came without a README or licence, so public release depends on recording this.
+**Data source:** A synthetic hospital dataset generated with AI by a mentor and shared with the author for training. The records do not describe real patients. Only aggregated results are published.
 
 ## 7. ERD - Entity Relationship Diagram
 
