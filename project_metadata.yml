@@ -51,13 +51,13 @@ tools:
 
 data:
   sources: 
-  - name: "Synthetic hospital dataset generated with AI by a mentor and shared with the author"
+    - name: "Synthetic hospital dataset generated with AI by a mentor and shared with the author"
       type: "csv"
       access: "private"
   row_count_approx: "27891"
   date_range:
-    start: "2011-01-02"
-    end: "2022-02-05"
+      start: "2011-01-02"
+      end: "2022-02-05"
 
 outputs:
   - type: "notebook"
