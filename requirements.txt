@@ -1,1 +1,6 @@
+# Check this list against the imports in notebooks/p3_analysis.ipynb before publishing.
+pandas
+numpy
+matplotlib
+jupyter
 
