@@ -50,7 +50,7 @@ tools:
     - "matplotlib"
 
 data:
-  sources:
+  sources: synthetic hospital dataset generated with AI by a mentor and shared with the author
     - name: "Hospital patient records (supplier and licence to be recorded)"
       type: "csv"
       access: "private"
