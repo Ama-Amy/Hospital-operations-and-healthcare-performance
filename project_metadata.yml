@@ -6,67 +6,89 @@
 # ============================================================
 
 project:
-  name: "[Project Title]"
-  slug: "[project-title-lowercase-hyphenated]"   # Used for folder names, URLs
+  name: "Hospital Operations & Healthcare Performance"
+  slug: "hospital-operations-and-healthcare-performance"      # Used for folder names, URLs
   version: "1.0.0"
-  status: "completed"                             # Options: in-progress | completed | archived
-  last_updated: "YYYY-MM-DD"
+  status: "in-progress"                           # Options: in-progress | completed | archived
+  last_updated: "2026-12-21"
 
 author:
-  name: "[Your Full Name]"
-  role: "[Your Role or Title]"
-  github: "[github_username]"
+  name: "Chiamaka Ijezie"
+  role: "Data Analyst"
+  github: "Ama-Amy"
   linkedin: "[linkedin_profile_url]"
-  email: "[optional]"
+  email: ""
 
 project_type:
-  primary: "[e.g., exploratory-analysis]"        # See taxonomy below
+  primary: "end-to-end"                          # See taxonomy below
   secondary:
-    - "[e.g., dashboard]"
-    - "[e.g., data-pipeline]"
+    - "sql-analysis"
+    - "dashboard"
 
 # PROJECT TYPE TAXONOMY (pick what applies):
 # exploratory-analysis | sql-analysis | dashboard | data-pipeline
 # predictive-model | data-cleaning | reporting | visualization
 # end-to-end | automation | other
 
-domain: "[e.g., finance / healthcare / marketing / operations / education / other]"
+domain: "healthcare"
 
 tools:
   languages:
-    - "[e.g., Python 3.11]"
-    - "[e.g., SQL]"
+    - "Python"
+    - "SQL"
   libraries:
-    - "[e.g., pandas 2.0]"
-    - "[e.g., matplotlib 3.7]"
+    - "pandas"
+    - "numpy"
+    - "matplotlib"
   platforms:
-    - "[e.g., GitHub]"
-    - "[e.g., Google Colab]"
+    - "MySQL"
+    - "Jupyter"
+    - "GitHub"
   visualization:
-    - "[e.g., Power BI]"
-    - "[e.g., Tableau]"
-    - "[e.g., Plotly]"
+    - "Power BI"
+    - "Excel pivot tables"
+    - "matplotlib"
 
 data:
   sources:
-    - name: "[Source name]"
-      type: "[csv / api / database / web-scrape / manual / public-dataset]"
-      access: "[public / private / simulated / anonymized]"
-  row_count_approx: "[e.g., 50000]"
+    - name: "Hospital patient records (supplier and licence to be recorded)"
+      type: "csv"
+      access: "private"
+  row_count_approx: "27891"
   date_range:
-    start: "YYYY-MM-DD"
-    end: "YYYY-MM-DD"
+    start: "2011-01-02"
+    end: "2022-02-05"
 
 outputs:
-  - type: "[notebook / dashboard / report / csv / script / slides]"
-    path: "[relative/path/to/output]"
-    description: "[One-line description]"
+  - type: "notebook"
+    path: "notebooks/p3_analysis.ipynb"
+    description: "Profile, cost analysis, seasonality check and six-month outlook with back-test"
+  - type: "dashboard"
+    path: "reports/p3_report.pdf"
+    description: "One-page Power BI report, exported as PDF (the .pbix is not published)"
+  - type: "report"
+    path: "reports/p3_analysis.xlsx"
+    description: "Excel control totals and pivot tables"
+  - type: "report"
+    path: "docs/p3_memo.pdf"
+    description: "One-page memo with seven answers, three recommendations and one data limitation"
+  - type: "csv"
+    path: "data/processed/p3_encounter_summary.csv"
+    description: "Aggregate encounter summary (no patient IDs)"
+  - type: "script"
+    path: "queries/p3_queries.sql"
+    description: "Database setup, the encounter view and the queries behind the findings"
 
 dependencies:
-  file: "[requirements.txt / environment.yml / packages.R / none]"
-  notes: "[Any setup instructions or environment caveats]"
+  file: "requirements.txt"
+  notes: "The notebook reads a private encounter-level file kept outside the repository, so read the HTML export instead. The SQL script needs a local MySQL server."
 
 tags:
-  - "[keyword-1]"
-  - "[keyword-2]"
-  - "[keyword-3]"
+  - "sql"
+  - "python"
+  - "power-bi"
+  - "excel"
+  - "healthcare-analytics"
+  - "hospital-operations"
+  - "cost-analysis"
+  - "forecasting"
